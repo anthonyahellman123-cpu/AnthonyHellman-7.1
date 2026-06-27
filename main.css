@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(151, 238, 238);
+    color: rgb(15, 15, 15);
+}
+
+nav{
+    height: 600px;
+    width: 200px;
+    float: left;
+    padding: 5px;
+    line-height: 30px;
+}
+
+footer{
+    text-align: center;
+    margin-right: 200px;
+}
+
+#memeImage{
+    margin-right: 200px;
+}
+
+header{
+    text-align: center;
+}
+/* Allows the meme to move */
+#memeImage
+{
+    position: absolute;
+    left: 100px;
+    top: 200px;
+}
